@@ -1,5 +1,10 @@
 # SBDIA - Aplicações Avançadas de IA e Big Data na Segurança
 
+## 👥 Equipe
+- **Vitor Vogl**
+- **Nataliny Eleutério da Silva**
+- **José Lissandro dos Santos**
+
 Este projeto apresenta uma solução de defesa proativa para APIs críticas em ambientes de nuvem, integrando análise de Big Data, detecção de anomalias por Inteligência Artificial e resposta automatizada a incidentes (SOAR).
 
 ## 🚀 Arquitetura da Solução
